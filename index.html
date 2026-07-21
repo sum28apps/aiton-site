@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AITON INTELLIGENCE — One Platform. Endless Possibilities.</title>
+<meta name="description" content="AITON INTELLIGENCE unifies real estate, finance, AI, media and investment solutions in one intelligent ecosystem.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='url(%23g)'/%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f7931e'/%3E%3Cstop offset='1' stop-color='%23f2541b'/%3E%3C/linearGradient%3E%3Ctext x='17' y='24' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='20' font-weight='800' font-style='italic' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Cormorant:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #05070a; }
+  body {
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #05070a; }
+  ::-webkit-scrollbar-thumb { background: #23262b; border-radius: 6px; }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 15px 26px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #f7931e, #f2541b);
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    transition: filter .2s ease, transform .2s ease;
+  }
+  .btn-primary:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+  /* ---------- header ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 48px;
+    background: rgba(5, 7, 10, 0.82);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark {
+    width: 34px; height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #f7931e, #f2541b);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-style: italic; font-size: 17px; color: #fff;
+  }
+  .brand-name { line-height: 1.02; }
+  .brand-name b { display: block; font-weight: 800; letter-spacing: 1px; font-size: 15px; }
+  .brand-name span { display: block; font-weight: 600; letter-spacing: 3px; font-size: 9px; color: #9aa0a8; }
+  .site-nav { display: flex; align-items: center; gap: 30px; font-size: 14px; color: #c8ccd2; }
+  .site-nav a:hover { color: #f26522; }
+  .site-nav a.active { color: #f26522; }
+  .header-cta {
+    padding: 11px 22px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #f7931e, #f2541b);
+    color: #fff; font-weight: 700; font-size: 14px;
+    white-space: nowrap;
+    transition: filter .2s ease;
+  }
+  .header-cta:hover { filter: brightness(1.1); }
+
+  /* ---------- hero ---------- */
+  .hero {
+    position: relative;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: url('assets/21957.jpg') center / cover no-repeat;
+  }
+  .hero-scrim {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(90deg, rgba(5,7,10,0.96) 0%, rgba(5,7,10,0.7) 42%, rgba(5,7,10,0.15) 100%),
+      linear-gradient(180deg, rgba(5,7,10,0.35), rgba(5,7,10,0.9));
+    pointer-events: none;
+  }
+  .hero-content { position: relative; z-index: 2; padding: 60px 48px; max-width: 640px; }
+  .hero-badge {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid rgba(242, 101, 34, 0.55);
+    border-radius: 6px;
+    color: #f7a24a;
+    font-size: 11px; letter-spacing: 1.5px; font-weight: 600;
+  }
+  .hero h1 {
+    margin: 22px 0 0;
+    font-size: 60px; line-height: 1.02; font-weight: 800; letter-spacing: -1.5px;
+  }
+  .hero h1 .dot { color: #f26522; }
+  .hero p {
+    margin: 22px 0 32px;
+    font-size: 17px; line-height: 1.55; color: #b7bcc4; max-width: 440px;
+  }
+  .hero-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .btn-ghost {
+    display: flex; align-items: center; gap: 10px;
+    padding: 15px 22px;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #fff; font-weight: 600; font-size: 15px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .btn-ghost:hover { border-color: rgba(255,255,255,0.5); background: rgba(255,255,255,0.05); }
+  .play-icon {
+    display: inline-flex;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    align-items: center; justify-content: center;
+    font-size: 9px;
+  }
+
+  /* ---------- ecosystem ---------- */
+  .ecosystem {
+    position: relative;
+    padding: 0 48px 80px;
+    background: radial-gradient(1200px 600px at 50% -120px, rgba(242,101,34,0.06), transparent 60%), #05070a;
+  }
+  .maintenance {
+    max-width: 620px;
+    margin: -34px auto 0;
+    display: flex; align-items: center; gap: 16px;
+    padding: 16px 26px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 18, 23, 0.92);
+    position: relative; z-index: 3;
+  }
+  .maintenance-icon {
+    display: inline-flex;
+    flex: none;
+    width: 30px; height: 30px;
+    border: 1px dashed #f26522;
+    border-radius: 50%;
+    align-items: center; justify-content: center;
+    color: #f26522;
+  }
+  .maintenance-cn { font-size: 16px; font-weight: 500; }
+  .maintenance-en { font-size: 12px; letter-spacing: 1px; color: #f7a24a; font-weight: 600; }
+
+  .section-head { text-align: center; margin: 56px 0 40px; }
+  .section-head h2 { font-size: 34px; font-weight: 800; }
+  .section-head h2 em { font-style: normal; color: #f26522; }
+  .section-head p { margin-top: 10px; color: #9aa0a8; font-size: 15px; }
+  .section-head .rule {
+    width: 54px; height: 3px;
+    background: #f26522;
+    margin: 16px auto 0;
+    border-radius: 2px;
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+  .eco-card {
+    display: flex; flex-direction: column;
+    padding: 26px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, #0d1015, #0a0c11);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    transition: border-color .25s ease, transform .25s ease;
+  }
+  .eco-card:hover { border-color: rgba(242, 101, 34, 0.5); transform: translateY(-4px); }
+  .eco-card-head { display: flex; align-items: flex-start; gap: 14px; }
+  .eco-icon {
+    flex: none;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .eco-card h3 { font-size: 21px; font-weight: 800; line-height: 1.15; }
+  .eco-card > p { margin: 16px 0 0; color: #9aa0a8; font-size: 13.5px; line-height: 1.55; }
+  .eco-photo {
+    margin-top: 18px;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 150px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  .eco-more {
+    margin-top: 16px;
+    display: flex; align-items: center; gap: 8px;
+    color: #f26522; font-weight: 600; font-size: 14px;
+  }
+
+  .photo-res  { background-image: url('assets/21956.jpg'); }
+  .photo-com  { background-image: url('assets/21959.jpg'); }
+  .photo-flip { background-image: url('assets/21958.jpg'); }
+  .photo-bank { background-image: url('assets/21957.jpg'); }
+  .photo-film { background-image: url('assets/21959.jpg'); }
+  .photo-ai   { background-image: url('assets/21956.jpg'); }
+
+  /* ---------- stats band ---------- */
+  .stats {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 42px 48px;
+    background: #070a0e;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 32px;
+  }
+  .stats-title { font-size: 25px; font-weight: 800; line-height: 1.25; }
+  .stats-title em { font-style: normal; color: #f26522; display: block; }
+  .stats-figures { display: flex; gap: 46px; flex-wrap: wrap; }
+  .stat { text-align: center; }
+  .stat b { font-size: 26px; font-weight: 800; color: #f7a24a; }
+  .stat span { display: block; color: #8a9099; font-size: 12px; margin-top: 4px; }
+
+  /* ---------- footer ---------- */
+  .site-footer {
+    padding: 44px 48px;
+    background: #05070a;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+    gap: 30px;
+  }
+  .footer-brand .brand-mark { width: 30px; height: 30px; border-radius: 8px; font-size: 15px; }
+  .footer-brand .brand-name b { font-size: 14px; }
+  .footer-brand .brand-name span { font-size: 8px; }
+  .footer-brand p {
+    margin-top: 16px;
+    color: #6f757e; font-size: 12.5px; line-height: 1.6;
+    max-width: 260px;
+  }
+  .footer-col h4 { font-weight: 700; font-size: 13px; margin-bottom: 14px; }
+  .footer-col nav { display: flex; flex-direction: column; gap: 9px; color: #8a9099; font-size: 13px; }
+  .footer-col nav a:hover { color: #f26522; }
+  .social-row { display: flex; gap: 10px; }
+  .social-row span {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; color: #8a9099;
+    cursor: pointer;
+    transition: border-color .2s ease, color .2s ease;
+  }
+  .social-row span:hover { border-color: rgba(242,101,34,0.6); color: #f26522; }
+  .copyright {
+    text-align: center;
+    padding: 18px;
+    background: #05070a;
+    color: #565b63; font-size: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* ---------- intro overlay ---------- */
+  .intro {
+    position: fixed; inset: 0;
+    z-index: 100;
+    cursor: pointer;
+    overflow: hidden;
+    background: #06090c;
+    transition: opacity 1s ease, visibility 1s ease;
+  }
+  .intro.hidden { opacity: 0; visibility: hidden; }
+  .intro-bg {
+    position: absolute; inset: 0;
+    background: url('assets/21958.jpg') center / cover no-repeat;
+  }
+  .intro-scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(6,9,12,0.55), rgba(6,9,12,0.35) 45%, rgba(6,9,12,0.7));
+    pointer-events: none;
+  }
+  .intro-layout {
+    position: relative; z-index: 2;
+    height: 100%;
+    display: flex; flex-direction: column;
+    pointer-events: none;
+    color: #ece9e2;
+    font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
+  }
+  .intro-top {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 30px 52px;
+  }
+  .intro-top-links { display: flex; gap: 36px; font-size: 19px; letter-spacing: 0.5px; }
+  .intro-top-demo { font-size: 21px; letter-spacing: 0.5px; }
+  .intro-top-cart { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+  .intro-top-cart .cart-icon { font-size: 20px; }
+  .intro-center {
+    flex: 1;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 20px 24px 30px;
+    min-height: 0;
+  }
+  .intro-center h1 {
+    font-size: clamp(48px, 8vw, 104px);
+    line-height: 0.98; font-weight: 500; letter-spacing: 3px;
+  }
+  .intro-tagline {
+    margin-top: clamp(14px, 2.4vw, 26px);
+    font-size: clamp(17px, 2vw, 24px);
+    font-weight: 400; letter-spacing: 0.4px;
+  }
+  .intro-rule {
+    width: 110px; height: 1px;
+    background: rgba(236, 233, 226, 0.75);
+    margin: clamp(20px, 4vw, 42px) 0;
+  }
+  .intro-blurb {
+    font-size: clamp(15px, 1.6vw, 20px);
+    line-height: 1.55;
+    max-width: 560px;
+    color: #d7d3cb;
+  }
+  .intro-enter {
+    flex: none;
+    text-align: center;
+    padding-bottom: 28px;
+    font-size: 13px; letter-spacing: 3px;
+    color: rgba(236, 233, 226, 0.65);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 1024px) {
+    .card-grid { grid-template-columns: repeat(2, 1fr); }
+    .site-nav { display: none; }
+    .site-footer { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 680px) {
+    .site-header, .hero-content, .ecosystem, .stats, .site-footer { padding-left: 22px; padding-right: 22px; }
+    .card-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 42px; }
+    .site-footer { grid-template-columns: 1fr; }
+    .intro-top { padding: 22px 24px; }
+    .intro-top-links { font-size: 16px; gap: 20px; }
+    .intro-top-demo { font-size: 17px; }
+    .stats-figures { gap: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== HOMEPAGE ===================== -->
+<div class="page">
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark">A</span>
+      <span class="brand-name"><b>AITON</b><span>INTELLIGENCE</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="#" class="active">Home</a>
+      <a href="#">Solutions ▾</a>
+      <a href="#">Products</a>
+      <a href="#">Resources ▾</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </nav>
+    <a href="#" class="header-cta">Book a Demo</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="hero-badge">AI-POWERED REAL ESTATE ECOSYSTEM</span>
+      <h1>One Platform.<br>Endless Possibilities<span class="dot">.</span></h1>
+      <p>AITON INTELLIGENCE unifies real estate, finance, AI, media and investment solutions in one intelligent ecosystem.</p>
+      <div class="hero-actions">
+        <a href="#ecosystem" class="btn-primary">Explore Our Solutions</a>
+        <a href="#" class="btn-ghost"><span class="play-icon">▶</span> Watch Overview</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ecosystem" class="ecosystem">
+    <div class="maintenance">
+      <span class="maintenance-icon">⚙</span>
+      <div>
+        <div class="maintenance-cn">新系统维护升级中，敬请期待</div>
+        <div class="maintenance-en">NEW SYSTEM UPGRADING, COMING SOON</div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Our Intelligent <em>Ecosystem</em></h2>
+      <p>Six powerful platforms. One unified vision.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="card-grid">
+
+      <a class="eco-card" href="https://ai-realty-residential.ai-realty-5133.chatgpt.site" target="_blank" rel="noopener">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#6d4bd8;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="4" y="3" width="10" height="18"/><rect x="14" y="8" width="6" height="13"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="11" x2="11" y2="11"/><line x1="7" y1="15" x2="11" y2="15"/></svg>
+          </span>
+          <h3>AI Realty<br>Residential</h3>
+        </div>
+        <p>Discover dream homes, access exclusive listings, and connect with top agents. Buy, sell, and invest with confidence.</p>
+        <div class="eco-photo photo-res" role="img" aria-label="Luxury residential estate at sunset"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </a>
+
+      <a class="eco-card" href="https://aiton-commercial-preview.ai-realty-5133.chatgpt.site" target="_blank" rel="noopener">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#2f6df0;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="4" y="3" width="10" height="18"/><rect x="14" y="8" width="6" height="13"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="11" x2="11" y2="11"/><line x1="7" y1="15" x2="11" y2="15"/></svg>
+          </span>
+          <h3>AI Realty<br>Commercial</h3>
+        </div>
+        <p>Find the perfect space for your business. Office, retail, industrial—smart search powered by AI.</p>
+        <div class="eco-photo photo-com" role="img" aria-label="Aerial view of an estate at dusk"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </a>
+
+      <a class="eco-card" href="https://aiton-flipper-preview.ai-realty-5133.chatgpt.site" target="_blank" rel="noopener">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#4caf50;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 11 L12 4 L20 11"/><rect x="6" y="11" width="12" height="9"/><rect x="10" y="14" width="4" height="6"/></svg>
+          </span>
+          <h3>AI Realty<br>Flipper</h3>
+        </div>
+        <p>Find undervalued properties, analyze deals, estimate rehab costs, and maximize ROI.</p>
+        <div class="eco-photo photo-flip" role="img" aria-label="Renovated luxury interior with ocean view"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </a>
+
+      <div class="eco-card">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#e07b1e;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 9 L12 4 L20 9"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="6" y1="9" x2="6" y2="17"/><line x1="10" y1="9" x2="10" y2="17"/><line x1="14" y1="9" x2="14" y2="17"/><line x1="18" y1="9" x2="18" y2="17"/><line x1="4" y1="19" x2="20" y2="19"/></svg>
+          </span>
+          <h3>Agentic AI Software<br>for Bank &amp; Loan</h3>
+        </div>
+        <p>Intelligent lending software for banks and lenders. Automate underwriting, risk analysis, and loan management with AI agents.</p>
+        <div class="eco-photo photo-bank" role="img" aria-label="Poolside terrace at sunset"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </div>
+
+      <div class="eco-card">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#d64a8f;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 10 L21 7 L21 17 L15 14 Z"/></svg>
+          </span>
+          <h3>AITON<br>FILM &amp; MEDIA</h3>
+        </div>
+        <p>打造高品质影视内容与IP，赋能品牌传播，连接全球市场。</p>
+        <div class="eco-photo photo-film" role="img" aria-label="Cinematic aerial of a coastal estate"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </div>
+
+      <div class="eco-card">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#1aa9c4;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="5" y="8" width="14" height="11" rx="2"/><line x1="12" y1="4" x2="12" y2="8"/><circle cx="12" cy="4" r="1.2" fill="#fff"/><circle cx="9.5" cy="13" r="1.2" fill="#fff"/><circle cx="14.5" cy="13" r="1.2" fill="#fff"/></svg>
+          </span>
+          <h3>AITON AI<br>（智能体）</h3>
+        </div>
+        <p>AI智能体驱动业务增长，自动化流程，提升效率，创造更多价值。</p>
+        <div class="eco-photo photo-ai" role="img" aria-label="Stone mansion at sunset"></div>
+        <div class="eco-more">Learn More <span>→</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stats-title">Technology. Data. People.<em>Redefining Real Estate.</em></div>
+    <div class="stats-figures">
+      <div class="stat"><b>10B+</b><span>交易金额 / 年</span></div>
+      <div class="stat"><b>15K+</b><span>活跃用户</span></div>
+      <div class="stat"><b>50+</b><span>合作伙伴</span></div>
+      <div class="stat"><b>AI</b><span>驱动创新</span></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <div class="brand">
+        <span class="brand-mark">A</span>
+        <span class="brand-name"><b>AITON</b><span>INTELLIGENCE</span></span>
+      </div>
+      <p>AITON INTELLIGENCE 致力于通过AI和大数据技术，重塑房地产、金融与内容产业的未来。</p>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <nav><a href="#">About Us</a><a href="#">Careers</a><a href="#">News</a><a href="#">Contact Us</a></nav>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <nav><a href="#">Blog</a><a href="#">Webinars</a><a href="#">Help Center</a><a href="#">Case Studies</a></nav>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <nav><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Disclaimer</a></nav>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social-row">
+        <span title="WeChat">微</span>
+        <span title="LinkedIn">in</span>
+        <span title="Video">▶</span>
+        <span title="More">◎</span>
+      </div>
+    </div>
+  </footer>
+  <div class="copyright">© 2026 AITON INTELLIGENCE. All Rights Reserved.</div>
+
+</div>
+
+<!-- ===================== INTRO OVERLAY ===================== -->
+<div class="intro" id="intro" role="button" tabindex="0" aria-label="Enter site">
+  <div class="intro-bg" aria-hidden="true"></div>
+  <div class="intro-scrim" aria-hidden="true"></div>
+  <div class="intro-layout">
+    <div class="intro-top">
+      <div class="intro-top-links"><span>press</span><span>contact</span></div>
+      <div class="intro-top-demo">Book.a.demo</div>
+      <div class="intro-top-cart"><span class="cart-icon">🛒</span> 0</div>
+    </div>
+    <div class="intro-center">
+      <h1>AITON<br>INTELLIGENCE</h1>
+      <p class="intro-tagline">One platform, endless possibility.</p>
+      <div class="intro-rule"></div>
+      <p class="intro-blurb">Aiton It, unifies real estate, finance, AI, media and investment solutions in one intelligent ecosystem.</p>
+    </div>
+    <div class="intro-enter">CLICK ANYWHERE TO ENTER</div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var intro = document.getElementById('intro');
+    var entered = false;
+
+    function enter() {
+      if (entered) return;
+      entered = true;
+      intro.classList.add('hidden');
+    }
+
+    intro.addEventListener('click', enter);
+    window.addEventListener('keydown', function (e) {
+      if (!entered && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        enter();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
