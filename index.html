@@ -357,6 +357,19 @@
     .intro-top-demo { font-size: 17px; }
     .stats-figures { gap: 28px; }
   }
+
+  a.eco-more { display:inline-flex; cursor:pointer; }
+  .gate { position:fixed; inset:0; z-index:200; display:none; align-items:center; justify-content:center; background:rgba(5,7,10,.78); backdrop-filter:blur(6px); }
+  .gate.open { display:flex; }
+  .gate-box { width:min(420px,90vw); background:#0d1117; border:1px solid rgba(255,255,255,.12); border-radius:16px; padding:32px 28px; text-align:center; }
+  .gate-box h3 { font-size:20px; margin-bottom:6px; }
+  .gate-box p { color:rgba(255,255,255,.6); font-size:14px; margin-bottom:20px; line-height:1.6; }
+  .gate-box input { width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,.18); background:#05070a; color:#fff; font-size:15px; margin-bottom:14px; }
+  .gate-box input:focus { outline:none; border-color:#f7931e; }
+  .gate-actions { display:flex; gap:10px; }
+  .gate-actions button { flex:1; padding:12px; border-radius:10px; font-size:15px; font-weight:600; cursor:pointer; border:1px solid rgba(255,255,255,.18); background:transparent; color:#fff; }
+  .gate-actions button.go { background:linear-gradient(135deg,#f7931e,#f2541b); border:none; }
+  .gate-msg { min-height:20px; margin-top:12px; font-size:13px; color:#f7931e; }
 </style>
 </head>
 <body>
@@ -395,13 +408,6 @@
   </section>
 
   <section id="ecosystem" class="ecosystem">
-    <div class="maintenance">
-      <span class="maintenance-icon">⚙</span>
-      <div>
-        <div class="maintenance-cn">新系统维护升级中，敬请期待</div>
-        <div class="maintenance-en">NEW SYSTEM UPGRADING, COMING SOON</div>
-      </div>
-    </div>
 
     <div class="section-head">
       <h2>Our Intelligent <em>Ecosystem</em></h2>
@@ -413,62 +419,50 @@
 
       <div class="eco-card">
         <div class="eco-card-head">
-          <span class="eco-icon" style="background:#6d4bd8;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="4" y="3" width="10" height="18"/><rect x="14" y="8" width="6" height="13"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="11" x2="11" y2="11"/><line x1="7" y1="15" x2="11" y2="15"/></svg>
+          <span class="eco-icon" style="background:#d64a8f;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 10 L21 7 L21 17 L15 14 Z"/></svg>
           </span>
-          <h3>AI Realty<br>Residential</h3>
+          <h3>AITON DRAMA &amp;<br>MARKETING</h3>
         </div>
-        <p>Discover dream homes, access exclusive listings, and connect with top agents. Buy, sell, and invest with confidence.</p>
+        <p>Turn every listing into a short drama premiere — your client stars, your property is the set.<br><span style="opacity:.75">AI 短剧营销：让客户主演、在自己的房子里拍一部首映短剧。</span></p>
+        <div class="eco-photo photo-film" role="img" aria-label="Cinematic aerial of a coastal estate"></div>
+        <a class="eco-more" href="https://drama.aiton.it/" target="_blank" rel="noopener">Learn More <span>→</span></a>
+      </div>
+
+      <div class="eco-card">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#6d4bd8;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
+          </span>
+          <h3>AI STUDIO &amp;<br>PLATFORM</h3>
+        </div>
+        <p>AI workbenches for topic selection, video generation and publishing across every channel.<br><span style="opacity:.75">AI 内容工作台：选题、生成视频、多平台发布，一站完成。</span></p>
         <div class="eco-photo photo-res" role="img" aria-label="Luxury residential estate at sunset"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
+        <a class="eco-more" href="https://studio.aiton.it/" target="_blank" rel="noopener">Learn More <span>→</span></a>
       </div>
 
       <div class="eco-card">
         <div class="eco-card-head">
           <span class="eco-icon" style="background:#2f6df0;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="4" y="3" width="10" height="18"/><rect x="14" y="8" width="6" height="13"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="11" x2="11" y2="11"/><line x1="7" y1="15" x2="11" y2="15"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1.5"/><line x1="7" y1="5" x2="7" y2="19"/><line x1="17" y1="5" x2="17" y2="19"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
           </span>
-          <h3>AI Realty<br>Commercial</h3>
+          <h3>VIDEO &amp;<br>FILMS</h3>
         </div>
-        <p>Find the perfect space for your business. Office, retail, industrial—smart search powered by AI.</p>
+        <p>Agent spotlight films, listing tour videos and brand promos — in English and Chinese.<br><span style="opacity:.75">经纪人个人品牌片、房源导览视频与品牌宣传片，中英双语。</span></p>
         <div class="eco-photo photo-com" role="img" aria-label="Aerial view of an estate at dusk"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
+        <a class="eco-more" href="https://video.aiton.it/" target="_blank" rel="noopener">Learn More <span>→</span></a>
       </div>
 
       <div class="eco-card">
         <div class="eco-card-head">
           <span class="eco-icon" style="background:#4caf50;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 11 L12 4 L20 11"/><rect x="6" y="11" width="12" height="9"/><rect x="10" y="14" width="4" height="6"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M2 9 L12 4 L22 9 L12 14 Z"/><path d="M6 11 L6 16 Q12 19 18 16 L18 11"/></svg>
           </span>
-          <h3>AI Realty<br>Flipper</h3>
+          <h3>SOCIAL MEDIA<br>ACADEMY</h3>
         </div>
-        <p>Find undervalued properties, analyze deals, estimate rehab costs, and maximize ROI.</p>
+        <p>Courses, e-books and an AI Social Coach to grow real, lead-generating audiences.<br><span style="opacity:.75">流量学院：课程、电子书与 AI Social Coach 账号诊断，帮你把流量变成客户。</span></p>
         <div class="eco-photo photo-flip" role="img" aria-label="Renovated luxury interior with ocean view"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
-      </div>
-
-      <div class="eco-card">
-        <div class="eco-card-head">
-          <span class="eco-icon" style="background:#e07b1e;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 9 L12 4 L20 9"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="6" y1="9" x2="6" y2="17"/><line x1="10" y1="9" x2="10" y2="17"/><line x1="14" y1="9" x2="14" y2="17"/><line x1="18" y1="9" x2="18" y2="17"/><line x1="4" y1="19" x2="20" y2="19"/></svg>
-          </span>
-          <h3>Agentic AI Software<br>for Bank &amp; Loan</h3>
-        </div>
-        <p>Intelligent lending software for banks and lenders. Automate underwriting, risk analysis, and loan management with AI agents.</p>
-        <div class="eco-photo photo-bank" role="img" aria-label="Poolside terrace at sunset"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
-      </div>
-
-      <div class="eco-card">
-        <div class="eco-card-head">
-          <span class="eco-icon" style="background:#d64a8f;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 10 L21 7 L21 17 L15 14 Z"/></svg>
-          </span>
-          <h3>AITON<br>FILM &amp; MEDIA</h3>
-        </div>
-        <p>打造高品质影视内容与IP，赋能品牌传播，连接全球市场。</p>
-        <div class="eco-photo photo-film" role="img" aria-label="Cinematic aerial of a coastal estate"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
+        <a class="eco-more" href="https://drama.aiton.it/academy" target="_blank" rel="noopener">Learn More <span>→</span></a>
       </div>
 
       <div class="eco-card">
@@ -478,9 +472,21 @@
           </span>
           <h3>AITON AI<br>（智能体）</h3>
         </div>
-        <p>AI智能体驱动业务增长，自动化流程，提升效率，创造更多价值。</p>
+        <p>AI agents that drive business growth, automate workflows and create more value.<br><span style="opacity:.75">AI智能体驱动业务增长，自动化流程，提升效率，创造更多价值。</span></p>
         <div class="eco-photo photo-ai" role="img" aria-label="Stone mansion at sunset"></div>
-        <div class="eco-more">Learn More <span>→</span></div>
+        <a class="eco-more" href="#" data-gate="ai">Enter Platform <span>→</span></a>
+      </div>
+
+      <div class="eco-card">
+        <div class="eco-card-head">
+          <span class="eco-icon" style="background:#e07b1e;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 9 L12 4 L20 9"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="6" y1="9" x2="6" y2="17"/><line x1="10" y1="9" x2="10" y2="17"/><line x1="14" y1="9" x2="14" y2="17"/><line x1="18" y1="9" x2="18" y2="17"/><line x1="4" y1="19" x2="20" y2="19"/></svg>
+          </span>
+          <h3>Agentic AI Software<br>for Bank &amp; Loan</h3>
+        </div>
+        <p>Intelligent lending software for banks and lenders. Automate underwriting, risk analysis, and loan management with AI agents.<br><span style="opacity:.75">面向银行与贷款机构的 AI 智能体软件：自动化审批、风控与贷款管理。</span></p>
+        <div class="eco-photo photo-bank" role="img" aria-label="Poolside terrace at sunset"></div>
+        <a class="eco-more" href="#" data-gate="bank">Enter Platform <span>→</span></a>
       </div>
 
     </div>
@@ -567,6 +573,47 @@
         e.preventDefault();
         enter();
       }
+    });
+  })();
+</script>
+
+
+<!-- ===================== PLATFORM PASSWORD GATE ===================== -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <form class="gate-box" id="gate-form">
+    <h3 id="gate-title">请输入平台密码</h3>
+    <p><span id="gate-name">Agentic AI Software for Bank &amp; Loan</span><br>Please enter the platform password</p>
+    <input type="password" id="gate-pass" placeholder="平台密码 / Password" autocomplete="current-password">
+    <div class="gate-actions">
+      <button type="button" id="gate-cancel">取消 Cancel</button>
+      <button type="submit" class="go">进入平台 Enter</button>
+    </div>
+    <div class="gate-msg" id="gate-msg"></div>
+  </form>
+</div>
+
+<script>
+  (function () {
+    // Platform targets. Access control must be enforced by each target platform itself.
+    var PLATFORMS = {
+      ai:   { name: 'AITON AI（智能体）', url: 'https://studio.aiton.it/content/robots' },   // Chris AI Studio · AI 机器人
+      bank: { name: 'Agentic AI Software for Bank & Loan', url: '' }  // TODO: Bank & Loan 平台地址
+    };
+    var current = null;
+    var gate = document.getElementById('gate');
+    var pass = document.getElementById('gate-pass');
+    var msg = document.getElementById('gate-msg');
+    function open(e) { e.preventDefault(); current = PLATFORMS[this.getAttribute('data-gate')]; document.getElementById('gate-name').textContent = current.name; msg.textContent = ''; pass.value = ''; gate.classList.add('open'); pass.focus(); }
+    function close() { gate.classList.remove('open'); }
+    document.querySelectorAll('[data-gate]').forEach(function (a) { a.addEventListener('click', open); });
+    document.getElementById('gate-cancel').addEventListener('click', close);
+    gate.addEventListener('click', function (e) { if (e.target === gate) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    document.getElementById('gate-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!pass.value) { msg.textContent = '请输入密码 / Please enter the password'; return; }
+      if (!current || !current.url) { msg.textContent = '平台即将开放，敬请期待 / Platform opening soon'; return; }
+      window.location.href = current.url;
     });
   })();
 </script>

@@ -15,8 +15,15 @@ Static one-page site implemented from the Claude Design project
 ## Behavior
 
 - Full-screen serif intro splash; click anywhere (or Enter / Space) fades into the homepage.
-- Sticky blurred header, hero, maintenance notice, six ecosystem cards, stats band, footer.
-- The Residential / Commercial / Flipper cards link to their live preview sites (open in a new tab).
+- Sticky blurred header, hero, six ecosystem cards, stats band, footer.
+- Ecosystem cards (open in a new tab unless noted):
+  - AITON DRAMA & MARKETING → https://drama.aiton.it/
+  - AI STUDIO & PLATFORM → https://studio.aiton.it/
+  - VIDEO & FILMS → https://video.aiton.it/
+  - SOCIAL MEDIA ACADEMY → https://drama.aiton.it/academy
+  - AITON AI（智能体）→ platform-password dialog, then https://studio.aiton.it/content/robots
+  - Agentic AI Software for Bank & Loan → platform-password dialog (target URL to be added in `PLATFORMS.bank.url`)
+- The password dialog is only an entry screen; real access control is enforced by each target platform.
 - Responsive: 3 → 2 → 1 card columns; nav links hide below 1024px.
 
 ## Preview
